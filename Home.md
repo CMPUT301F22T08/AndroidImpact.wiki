@@ -1,4 +1,5 @@
 Welcome to the AndroidImpact wiki!
+[Project Problem Description (eclass)](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633)
 
 # Members
 
