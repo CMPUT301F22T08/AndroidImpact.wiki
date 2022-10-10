@@ -4,7 +4,7 @@ Welcome to the AndroidImpact wiki!
 
 # Members
 
-| ** Name **       | **CCID** | **Github ID**  |
+| **Name**       | **CCID** | **Github ID**  |
 |------------------|----------|----------------|
 | Curtis Kan       | ctkan    | LeCitrus       |
 | Joshua Ji        | jnji     | OshuaJay       |
