@@ -14,7 +14,7 @@ Welcome to the AndroidImpact wiki!
 | Vedant Vyas      | vvyas1   | vedudx         |
 
 # Meeting Minutes
-* [2022-10-10]()
+* [2022-10-10](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/2022-10-10-Meeting)
 
 # Project Milestones
 
