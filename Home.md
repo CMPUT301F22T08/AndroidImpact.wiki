@@ -21,3 +21,9 @@ None yet
 
 * Part 1
   * [Team](https://github.com/CMPUT301F22T08/AndroidImpact/blob/main/doc/team.txt)
+* Part 2
+  * [UML Diagram]
+  * [Storyboard]
+  * [Backlog]
+* Part 3
+  * None yet
