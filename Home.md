@@ -4,14 +4,14 @@ Welcome to the AndroidImpact wiki!
 
 # Members
 
-| **Name** | **CCID**       |
-|----------|----------------|
-| ctkan    | LeCitrus       |
-| jnji     | OshuaJay       |
-| clare2   | claremaodou    |
-| kailash  | kailashs2002   |
-| aneeljyo | ajsingh1012    |
-| vvyas1   | vedudx         |
+| ** Name **       | **CCID** | **Github ID**  |
+|------------------|----------|----------------|
+| Curtis Kan       | ctkan    | LeCitrus       |
+| Joshua Ji        | jnji     | OshuaJay       |
+| Clare Chen       | clare2   | claremaodou    |
+| Kailash Seshadri | kailash  | kailashs2002   |
+| Aneeljyot Alagh  | aneeljyo | ajsingh1012    |
+| Vedant Vyas      | vvyas1   | vedudx         |
 
 # Meeting Minutes
 
