@@ -23,6 +23,6 @@ Welcome to the AndroidImpact wiki!
 * Part 2
   * [CRC Cards](https://www.w3.org/Provider/Style/dummy.html)
   * [Storyboard](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/Part-2-Storyboard)
-  * [Backlog](https://github.com/CMPUT301F22T08/AndroidImpact/issues)
+  * [Backlog](https://github.com/orgs/CMPUT301F22T08/projects/1/views/1)
 * Part 3
   * None yet
