@@ -22,8 +22,7 @@ Welcome to the AndroidImpact wiki!
 * Part 1
   * [Team](https://github.com/CMPUT301F22T08/AndroidImpact/blob/main/doc/team.txt)
 * Part 2
-  * CRC Cards
-  [[https://github.com/CMPUT301F22T08/AndroidImpact/blob/main/doc/CRC%20Cards.png|alt=CRC Cards]]
+  * [CRC Cards](https://github.com/CMPUT301F22T08/AndroidImpact/blob/main/doc/CRC%20Cards.png)
 
 
   * [UI Mockup/Storyboard](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/Part-2-Storyboard)
