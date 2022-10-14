@@ -3,6 +3,11 @@ The entire team had input in the design of the UI Mockup and Storyboard flow.
 
 In case there is an issue with the images, here is the link to the [figma project](https://www.figma.com/file/rXglQXYsduihCFZca0YdnU/AndroidImpact-Storyboard-Part-2).
 
+# Video demonstration
+https://user-images.githubusercontent.com/68800077/195945909-43963370-20c3-4fd4-846a-7d8200b26d08.mp4
+
+
+
 # Storyboard with arrows (UI Transitions)
 <img width="444" alt="Screen Shot 2022-10-14 at 3 10 34 PM" src="https://user-images.githubusercontent.com/77589760/195945246-97a951e3-ba2f-4246-9506-7af84b819538.png">
 
