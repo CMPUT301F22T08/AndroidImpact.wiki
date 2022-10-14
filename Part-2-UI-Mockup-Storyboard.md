@@ -4,7 +4,7 @@ The entire team had input in the design of the UI Mockup and Storyboard flow.
 In case there is an issue with the images, here is the link to the [figma project](https://www.figma.com/file/rXglQXYsduihCFZca0YdnU/AndroidImpact-Storyboard-Part-2).
 
 # Video demonstration
-https://user-images.githubusercontent.com/68800077/195945909-43963370-20c3-4fd4-846a-7d8200b26d08.mp4
+[Android Impact Demo](https://user-images.githubusercontent.com/68800077/195945909-43963370-20c3-4fd4-846a-7d8200b26d08.mp4)
 
 
 
