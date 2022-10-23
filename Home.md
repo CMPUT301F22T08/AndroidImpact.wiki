@@ -17,6 +17,7 @@ Welcome to the AndroidImpact wiki!
 * [2022-10-10](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/2022.10.10-Meeting)
 * [2022-10-14](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/2022.10.14-Meeting)
 * [2022-10-15](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/2022.10.15-Meeting)
+## Sprint 1
 * [2022-10-19](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/2022.10.19-Planning-Scrum-Meeting)
 
 # Project Milestones
