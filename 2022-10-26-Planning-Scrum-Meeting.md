@@ -22,7 +22,7 @@
 - By 2022.11.03, we should have a polished prototype of the ingredients, ingredient storage, 
   recipes, and recipe list.
 
-# General Action Items
+# Action Items
 - Design the main menu UI and functionality
 - Merge code into one working project
 - Start fine-tuning the project (debug and add specifications)
@@ -33,7 +33,7 @@
 - Document answers to meeting prepared question in the wiki
 - Document answers to user story questions in the issues
 
-- **Individual Action Items**
+**Individual Action Items**
     - **Aneel:** US 02.08.01, US 02.07.01
         - Show images in RecipeList
         - Change sort 'default' name to 'date added'
