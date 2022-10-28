@@ -34,36 +34,36 @@
 - Document answers to user story questions in the issues
 
 **Individual Action Items**
-    - **Aneel:** US 02.08.01, US 02.07.01
-        - Show images in RecipeList
-        - Change sort 'default' name to 'date added'
-        - Change sort ASCII order to alphabet order
-        - Do unit tests for recipeList
-        - Add controllers to Recipes to specify sort, edit, and add functionality
-        - Turn RecipeList activity into fragment
-    - **Clare:** US 02.08.01, US 02.07.01
-        - Show images in RecipeList
-        - Change sort 'default' name to 'date added'
-        - Change sort ASCII order to alphabet order
-        - Do unit tests for recipeList
-        - Add controllers to Recipes to specify sort, edit, and add functionality
-        - Turn RecipeList activity into fragment
-    - **Curtis:** US 02.01.01, US 02.04.01 
-        - Add images to Recipe
-        - Do unit tests for recipe
-        - Decide which input are mandatory and which are not, make it clear through UI 
-        - Change servings and unit input to integers
-        - Show error messages for non-filled mandatory fields
-        - Turn Recipe activity into fragment
-    - **Kailash:** US 01.01.01, US 01.02.01, US 01.03.01   
-        - Decide which input are mandatory and which are not, make it clear through UI 
-        - Show error messages for non-filled mandatory fields
-        - Turn Ingredient activity into fragment
-    - **Josh:** US 01.01.01, US 01.02.01, US 01.03.01  
-        - Decide which input are mandatory and which are not, make it clear through UI 
-        - Show error messages for non-filled mandatory fields
-        - Turn Ingredient activity into fragment
-    - **Vedant:** US 01.05.01 
-        - Implement edit in ingredient list
-        - Add controllers to Ingredients to specify sort, edit, and add functionality
-        - Turn ingredientList activity into fragment
+  - **Aneel:** US 02.08.01, US 02.07.01
+      - Show images in RecipeList
+      - Change sort 'default' name to 'date added'
+      - Change sort ASCII order to alphabet order
+      - Do unit tests for recipeList
+      - Add controllers to Recipes to specify sort, edit, and add functionality
+      - Turn RecipeList activity into fragment
+  - **Clare:** US 02.08.01, US 02.07.01
+      - Show images in RecipeList
+      - Change sort 'default' name to 'date added'
+      - Change sort ASCII order to alphabet order
+      - Do unit tests for recipeList
+      - Add controllers to Recipes to specify sort, edit, and add functionality
+      - Turn RecipeList activity into fragment
+  - **Curtis:** US 02.01.01, US 02.04.01 
+      - Add images to Recipe
+      - Do unit tests for recipe
+      - Decide which input are mandatory and which are not, make it clear through UI 
+      - Change servings and unit input to integers
+      - Show error messages for non-filled mandatory fields
+      - Turn Recipe activity into fragment
+  - **Kailash:** US 01.01.01, US 01.02.01, US 01.03.01   
+      - Decide which input are mandatory and which are not, make it clear through UI 
+      - Show error messages for non-filled mandatory fields
+      - Turn Ingredient activity into fragment
+  - **Josh:** US 01.01.01, US 01.02.01, US 01.03.01  
+      - Decide which input are mandatory and which are not, make it clear through UI 
+      - Show error messages for non-filled mandatory fields
+      - Turn Ingredient activity into fragment
+  - **Vedant:** US 01.05.01 
+      - Implement edit in ingredient list
+      - Add controllers to Ingredients to specify sort, edit, and add functionality
+      - Turn ingredientList activity into fragment
