@@ -11,13 +11,18 @@
      - Do we have to exactly initialize half of our user stories by Project Part 3?
 
        **No, does not have to be exactly, just in terms of effort it should be an equal split.**
-     - How much detail regarding the attributes of a recipe should be show in recipeList?
-       **Up the project designers to decide the extent of how much info to show in recipeList other than the names**
-     - Do images have to be stored in firebase?
-       **Yes, all data should be stored in firebase**
-     - Can we allow duplicate ingredients in recipe?
-       **No**
 
+     - How much detail regarding the attributes of a recipe should be show in recipeList?
+
+       **Up the project designers to decide the extent of how much info to show in recipeList other than the names**
+
+     - Do images have to be stored in firebase?
+
+       **Yes, all data should be stored in firebase**
+
+     - Can we allow duplicate ingredients in recipe?
+
+       **No**
 
 # Takeaways
 - On schedule, need to keep up the pace to reach milestones by deadline
