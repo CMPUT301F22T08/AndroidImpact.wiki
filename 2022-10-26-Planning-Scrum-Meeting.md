@@ -8,10 +8,10 @@
   - UML rough diagram has been created
   - Figma storyboards have been updated
 - **Answers to previous questions:**
-     - 
-       **For now, no.**
      - Do we have to exactly initialize half of our user stories by Project Part 3?
        ** No, does not have to be exactly, just in terms of effort it should be an equal split. **
+     - How much detail regarding the attributes of a recipe should be show in recipeList?
+       ** Up the project designers to decide the extent of how much info to show in recipeList other than the names**
 
 
 # Takeaways
@@ -35,7 +35,7 @@
 - **Individual Action Items**
 
      - **Aneel:** US 02.08.01, US 02.07.01
-                  - Show images in RecipeList
+      - Show images in RecipeList
                   - Change sort 'default' name to 'date added'
                   - Change sort ASCII order to alphabet order
                   - Do unit tests for recipeList
