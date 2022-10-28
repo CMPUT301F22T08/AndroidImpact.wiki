@@ -12,6 +12,10 @@
        ** No, does not have to be exactly, just in terms of effort it should be an equal split. **
      - How much detail regarding the attributes of a recipe should be show in recipeList?
        ** Up the project designers to decide the extent of how much info to show in recipeList other than the names**
+     - Do images have to be stored in firebase?
+       ** Yes, all data should be stored in firebase**
+     - Can we allow duplicate ingredients in recipe?
+       ** No**
 
 
 # Takeaways
@@ -54,6 +58,7 @@
       - Decide which input are mandatory and which are not, make it clear through UI 
       - Change servings and unit input to integers
       - Show error messages for non-filled mandatory fields
+      - Add category should be a separate method which includes a drop-down/fields of existing ingredients
       - Turn Recipe activity into fragment
   - **Kailash:** US 01.01.01, US 01.02.01, US 01.03.01   
       - Decide which input are mandatory and which are not, make it clear through UI 
