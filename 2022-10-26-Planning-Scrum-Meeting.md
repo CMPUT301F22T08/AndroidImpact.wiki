@@ -33,9 +33,8 @@
 - Document answers to meeting prepared question in the wiki
 - Document answers to user story questions in the issues
 - **Individual Action Items**
-
-     - **Aneel:** US 02.08.01, US 02.07.01
-      - Show images in RecipeList
+ - **Aneel:** US 02.08.01, US 02.07.01
+  - Show images in RecipeList
       - Change sort 'default' name to 'date added'
                   - Change sort ASCII order to alphabet order
                   - Do unit tests for recipeList
