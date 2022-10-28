@@ -36,7 +36,7 @@
 
      - **Aneel:** US 02.08.01, US 02.07.01
       - Show images in RecipeList
-                  - Change sort 'default' name to 'date added'
+      - Change sort 'default' name to 'date added'
                   - Change sort ASCII order to alphabet order
                   - Do unit tests for recipeList
                   - Add controllers to Recipes to specify sort, edit, and add functionality
