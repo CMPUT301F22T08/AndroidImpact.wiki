@@ -31,7 +31,7 @@
 - Cohesiveness between pairs in the group; maybe set aside time to get everyone on the same page
 - Ask Wong more questions
 
-# EVERYONE STAYING CALM? (EMOJI REPRESENTING EMOTIONAL STATE)
+## EVERYONE STAYING CALM? (EMOJI REPRESENTING EMOTIONAL STATE)
 ✔️  Aneel
 
 ✔️ Clare
