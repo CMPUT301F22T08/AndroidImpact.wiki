@@ -33,8 +33,13 @@
 
 # EVERYONE STAYING CALM? (EMOJI REPRESENTING EMOTIONAL STATE)
 ✔️  Aneel
+
 ✔️ Clare
+
 ✔️ Curtis
+
 ❓  Josh
-✔️ Kailash
+
+💀 Kailash
+
 ✔️ Vedant
