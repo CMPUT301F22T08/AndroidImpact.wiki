@@ -4,16 +4,20 @@
 - Everyone is here
 # Review
 ## Work completed 
+- Documenting wikis, answers on issues 
 - Began to write UML diagrams
 - Firebase implementation
 - Simple IngredientStorage, addIngredient, RecipeList, and Recipe UI
 - Simple add and delete functionality from ingredient storage and recipe list, connected to database
+- Merged some branches from pair programming
+- Fixed CI tests
 ## Work not completed
+- Tests for recipes, recipe list
 - Update figma diagrams
 - Refine input correctness for adding ingredients/recipes
 - Polish UI elements
 - Implementing images into recipes, and the database
--
+- Most user stories that were assigned were not fully finished/tested
 
 # Retrospective
 ## What went well
@@ -25,8 +29,12 @@
 - 1 or 2 more scrum meetings (only had 2 scrum meetings this sprint)
 - Shorten meeting time (often got extended as we got distracted by specifics)
 - Cohesiveness between pairs in the group; maybe set aside time to get everyone on the same page
+- Ask Wong more questions
 
-# EVERYONE STAYING CALM AND MENTALLY SANE CHECK
-✔️
-✔️
-✔️ 
+# EVERYONE STAYING CALM? (EMOJI REPRESENTING EMOTIONAL STATE)
+✔️  Aneel
+✔️ Clare
+✔️ Curtis
+❓  Josh
+✔️ Kailash
+✔️ Vedant
