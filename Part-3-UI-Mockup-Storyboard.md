@@ -7,7 +7,7 @@ NOTE: only pages with UI changes have screenshots here. The rest have stayed the
 
 SUMMARY: for the most part, the figma stayed the same for US3 and US4 as those have not been developed yet. US1 and US2 had some minor design changes.
 # Video demonstration
-https://user-images.githubusercontent.com/68800077/200063521-4adbf23f-4a10-455e-a5d1-4fc1663cd285.mp4
+[Android Impact Demo Part 3](https://user-images.githubusercontent.com/68800077/200063521-4adbf23f-4a10-455e-a5d1-4fc1663cd285.mp4)
 
 # Storyboard with arrows (UI Transitions)
 ![Screenshot (3)](https://user-images.githubusercontent.com/68800077/200055140-ae926fbf-939a-4afb-bb98-b6eedee1a264.png)
