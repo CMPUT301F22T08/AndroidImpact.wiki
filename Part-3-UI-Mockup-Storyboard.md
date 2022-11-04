@@ -5,6 +5,7 @@ In case there is an issue with the images, here is the link to the [figma projec
 
 NOTE: only pages with UI changes have screenshots here. The rest have stayed the same.
 
+SUMMARY: for the most part, the figma stayed the same for US3 and US4 as those have not been developed yet. US1 and US2 had some minor design changes.
 # Video demonstration
 
 # Storyboard with arrows (UI Transitions)
