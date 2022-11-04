@@ -42,5 +42,5 @@ Welcome to the AndroidImpact wiki!
 ### Part 3
   - All sprint planning and reviews are listed above
   - [UI Mockup/Storyboard](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/Part-3-UI-Mockup-Storyboard)
-  - [UML](https://app.diagrams.net/#G11tJXh89FniXD1ktxDNlPr7cNQQd345bV)
+  - [UML](https://github.com/CMPUT301F22T08/AndroidImpact/blob/main/doc/AndroidImpact-UML%20Part%203.png)
   - [Backlog](https://github.com/orgs/CMPUT301F22T08/projects/1/views/1)
