@@ -32,6 +32,7 @@ Welcome to the AndroidImpact wiki!
   * [2022-11-02 Planning Scrum Meeting](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/2022.11.02---Planning-Scrum-Meeting)
   * [2022-11-06 Daily Scrum Meeting](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/2022.11.06-Scrum-Meeting)
   * [2022-11-16 Review/Retrospective Meeting](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/2022.11.16-Sprint-2-and-3-Retrospective-and-Review-Meeting)
+### Sprint 4
 
 # Project Milestones
 
@@ -46,3 +47,8 @@ Welcome to the AndroidImpact wiki!
   - [UI Mockup/Storyboard](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/Part-3-UI-Mockup-Storyboard)
   - [UML](https://github.com/CMPUT301F22T08/AndroidImpact/blob/main/doc/AndroidImpact-UML%20Part%203.png)
   - [Backlog](https://github.com/orgs/CMPUT301F22T08/projects/1/views/1)
+### Part 4
+  - All sprint planning and reviews are listed above
+  - [Final UI Mockup/Storyboard]()
+  - [Final UML]()
+  - [Final Backlog]()
