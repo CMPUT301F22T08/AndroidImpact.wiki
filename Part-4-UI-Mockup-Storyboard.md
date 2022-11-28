@@ -20,8 +20,18 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 
 
 # UI Mockup for US 01
-- Floating action button is now global; it shows on all for main US pages
-- Not pictured: Category is only a chip, not text when expanded to show more details
+- Changed the sort filter view
+- Changed the un-expanded details from expiration date to category and location chips
+- Changed the expanded details to show the expiration date
+<img width="257" alt="image" src="https://user-images.githubusercontent.com/77589760/204207677-8b91c260-a0e9-4257-851a-cc235f9d9795.png">
+
+- Changed the grey editing boxes to black lines
+- Created drop-down views and edit buttons for location, unit, and category editing fields
+<img width="265" alt="image" src="https://user-images.githubusercontent.com/77589760/204208282-87cc83bf-20bd-417f-bcac-aac92e7adb07.png">
+
+- Created seperate activity views to edit location, unit, and category
+<img width="589" alt="image" src="https://user-images.githubusercontent.com/77589760/204208476-ad5a400b-e4da-46a9-b1f8-17a8dddc9b90.png">
+
 
 # UI Mockup for US 02
 - Floating action button change
