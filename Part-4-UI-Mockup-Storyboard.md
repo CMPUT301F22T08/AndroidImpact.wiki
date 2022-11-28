@@ -10,6 +10,7 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 # Video demonstration
 
 # Storyboard with arrows (UI Transitions)
+<img width="890" alt="image" src="https://user-images.githubusercontent.com/77589760/204353187-a5526951-f996-47eb-8a8d-e4a55279ecdc.png">
 
 # Storyboard without arrows (UI Mockup)
 
