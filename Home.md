@@ -2,6 +2,8 @@ Welcome to the AndroidImpact wiki!
 
 [Project Problem Description (eclass)](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633)
 <br/><br/>
+<br/><br/>
+<br/><br/>
 Public testing login credentials:
 
 Email: public@gmail.com
