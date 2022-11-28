@@ -17,6 +17,7 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 <img width="890" alt="image" src="https://user-images.githubusercontent.com/77589760/204353187-a5526951-f996-47eb-8a8d-e4a55279ecdc.png">
 
 # Storyboard without arrows (UI Mockup)
+<img width="867" alt="image" src="https://user-images.githubusercontent.com/77589760/204363978-9ca8a191-2e79-49dd-bb38-a65d1ff58399.png">
 
 # UI Mockup for home page
 - Cleaned up and simplified the view of the homepage
