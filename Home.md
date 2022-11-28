@@ -49,12 +49,12 @@ Welcome to the AndroidImpact wiki!
   - [UI Mockup/Storyboard](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/Part-2-UI-Mockup-Storyboard)
   - [Backlog](https://github.com/orgs/CMPUT301F22T08/projects/1/views/1)
 ### Part 3
-  - All sprint planning and reviews are listed above
+  - All sprint planning and reviews are listed above. Planning scrum meetings and review meetings were done with the TA.
   - [UI Mockup/Storyboard](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/Part-3-UI-Mockup-Storyboard)
   - [UML](https://github.com/CMPUT301F22T08/AndroidImpact/blob/main/doc/AndroidImpact-UML%20Part%203.png)
   - [Backlog](https://github.com/orgs/CMPUT301F22T08/projects/1/views/1)
 ### Part 4
-  - All sprint planning and reviews are listed above
+  - All sprint planning and reviews are listed above. Planning scrum meetings and review meetings were done with the TA.
   - [Final UI Mockup/Storyboard](https://github.com/CMPUT301F22T08/AndroidImpact/wiki/Part-4-UI-Mockup-Storyboard)
   - [Final UML]()
   - [Final Backlog](https://github.com/orgs/CMPUT301F22T08/projects/1)
