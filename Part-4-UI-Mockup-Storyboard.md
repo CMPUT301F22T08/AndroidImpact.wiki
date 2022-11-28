@@ -7,11 +7,11 @@ NOTE: only pages with UI changes have screenshots here. The rest have stayed the
 
 SUMMARY: for the last sprint, there were quite a few updates to UI design in terms of color-story and the layout of the user-interface (especially regarding US.3 and US.4).
 
-# 
+# Video demonstration
 
-https://user-images.githubusercontent.com/77589760/204357042-c1343b07-302b-4b77-8fbc-beab76d08216.mov
+[Android Impact Demo Part 3](https://user-images.githubusercontent.com/77589760/204357042-c1343b07-302b-4b77-8fbc-beab76d08216.mov)
 
-Video demonstration
+
 
 # Storyboard with arrows (UI Transitions)
 <img width="890" alt="image" src="https://user-images.githubusercontent.com/77589760/204353187-a5526951-f996-47eb-8a8d-e4a55279ecdc.png">
