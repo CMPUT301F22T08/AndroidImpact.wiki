@@ -14,8 +14,10 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 # Storyboard without arrows (UI Mockup)
 
 # UI Mockup for home page
-- Changed home page to login page
-- Will redirect to ingredient storage by default after successful logins
+- Cleaned up and simplified the view of the homepage
+- Added a view for user to sign up
+<img width="454" alt="image" src="https://user-images.githubusercontent.com/77589760/204206728-2c02e66c-c1c0-44d7-9924-b7d875f956c0.png">
+
 
 # UI Mockup for US 01
 - Floating action button is now global; it shows on all for main US pages
