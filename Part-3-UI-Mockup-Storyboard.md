@@ -7,7 +7,7 @@ NOTE: only pages with UI changes have screenshots here. The rest have stayed the
 
 SUMMARY: for the most part, the figma stayed the same for US3 and US4 as those have not been developed yet. US1 and US2 had some minor design changes.
 # Video demonstration
-[Android Impact Demo Part 3](https://user-images.githubusercontent.com/77589760/204358917-6fe61cd4-90b6-446b-82be-a17a578bab7e.mp4)
+[Android Impact Demo Part 3]
 
 
 
