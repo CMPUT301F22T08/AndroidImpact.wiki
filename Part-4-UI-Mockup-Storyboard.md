@@ -20,7 +20,7 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 
 
 # UI Mockup for US 01
-- Changed the sort filter view
+- Changed the sort filter UI
 - Changed the un-expanded details from expiration date to category and location chips
 - Changed the expanded details to show the expiration date
 <img width="257" alt="image" src="https://user-images.githubusercontent.com/77589760/204207677-8b91c260-a0e9-4257-851a-cc235f9d9795.png">
@@ -34,12 +34,19 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 
 
 # UI Mockup for US 02
-- Floating action button change
-- Removed view recipe activity; will be a dropdown box now
+- Changed the sort filter UI
+- Change the color of the detail chips
+<img width="164" alt="image" src="https://user-images.githubusercontent.com/77589760/204213870-15b8f9a5-442f-4f1f-8be5-5d4afaf47a8c.png">
 
+- Changed the layout of the Add Recipe editable textviews
+- Added a default image for recipe
+<img width="155" alt="image" src="https://user-images.githubusercontent.com/77589760/204213920-915ba774-9f7d-4ff8-b611-4688a86e0c69.png">
+
+- Created separate activity views for adding and editing ingredients in a recipe
+<img width="480" alt="image" src="https://user-images.githubusercontent.com/77589760/204214065-6713b67d-219d-4954-a0dd-ed5dadeb6679.png">
 
 # UI Mockup for US 03
 - Floating action button change
 
 # UI Mockup for US 04
-- Floating action button change
+- Changed the add meal plan view from a drop-down to re-directing to 
