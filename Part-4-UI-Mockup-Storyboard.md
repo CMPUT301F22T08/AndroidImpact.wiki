@@ -52,7 +52,8 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 - Completely changed the layout how to add a meal plan by connecting a pop-up that shows the recipe list or ingredient list when the button is clicked rather than a drop-down menu
 - Added different buttons to specify whether to add a recipe or ingredient
 - Added lines to seperate individual recipes/ingredients
-<img width="686" alt="image" src="https://user-images.githubusercontent.com/77589760/204221908-05b113c9-893b-45ca-8c57-bc1fdc5797bd.png>
+<img width="686" alt="Screenshot 2022-11-28 at 12 46 59 AM" src="https://user-images.githubusercontent.com/77589760/204222625-98b6ca0f-a0d0-49fc-93f4-4dfa14a79791.png">
+
 
 - Added a servings pop-up to for user input
 <img width="261" alt="image" src="https://user-images.githubusercontent.com/77589760/204222313-b281803d-ffa2-47b1-9542-2f6c917c5943.png">
