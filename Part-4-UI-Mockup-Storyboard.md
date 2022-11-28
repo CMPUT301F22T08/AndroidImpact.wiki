@@ -60,4 +60,18 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 
 
 # UI Mockup for US 04
-- Changed the add meal plan view from a drop-down to re-directing to 
+- Changed to a single picked up toggle instead of two
+- Changed the sort filter view
+- Added a 'PULL FROM MEAL PLAN' button
+- Added an arrow button to delete the item from shopping list
+<img width="280" alt="image" src="https://user-images.githubusercontent.com/77589760/204230508-23e6bdab-7f0c-4323-9d59-960a8b04fa73.png">
+
+- Created an add new shopping list item view
+- This UI screen shows the details the user must enter to create a shopping list item
+<img width="268" alt="image" src="https://user-images.githubusercontent.com/77589760/204230694-25505ac6-5ac8-49e7-8635-c28c12ab1dc2.png">
+
+- Created a UI screen that shows list of ingredients that need to be bought based on the user's meal plan
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/77589760/204230850-d2bdc851-53c4-4076-a00e-5d8d17ff28ab.png">
+
+- After clicking on 'Picked Up' shopping list, we implemented a pop-up that shows the number of servings to buy
+<img width="264" alt="image" src="https://user-images.githubusercontent.com/77589760/204231011-c604815c-5fb9-4903-8d0e-dd536dd9b948.png">
