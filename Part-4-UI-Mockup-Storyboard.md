@@ -21,8 +21,7 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 # UI Mockup for home page
 - Cleaned up and simplified the view of the homepage
 - Added a view for user to sign up
-<img width="454" alt="image" src="https://user-images.githubusercontent.com/77589760/204206728-2c02e66c-c1c0-44d7-9924-b7d875f956c0.png">
-
+<img width="343" alt="image" src="https://user-images.githubusercontent.com/77589760/204359284-ee647935-ff3c-4e60-b371-8d08bf15e746.png">
 
 # UI Mockup for US 01
 - Changed the sort filter UI
