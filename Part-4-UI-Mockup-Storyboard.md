@@ -9,8 +9,7 @@ SUMMARY: for the last sprint, there were quite a few updates to UI design in ter
 
 # Video demonstration
 
-[Android Impact Demo Part 4](https://user-images.githubusercontent.com/77589760/204358917-6fe61cd4-90b6-446b-82be-a17a578bab7e.mp4)
-
+[Android Impact Demo Part 4](https://user-images.githubusercontent.com/68800077/204370036-773f512e-0be4-4acd-9e3c-3281ca29299b.mp4)
 
 # Storyboard with arrows (UI Transitions)
 <img width="842" alt="image" src="https://user-images.githubusercontent.com/77589760/204369945-a88162e1-b9a9-455c-82bf-1c34bb6944be.png">
